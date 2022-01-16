@@ -5,4 +5,4 @@ Craftable Treasure Bags is a quality-of-life Terraria Modification that focuses 
 
 ***
 
-(This section is currently work in progress)
+[Items](https://github.com/Setnour6/CraftableTreasureBags/wiki/Items)
