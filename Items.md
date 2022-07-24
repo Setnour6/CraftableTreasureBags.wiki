@@ -12,7 +12,9 @@ Craftable on a Loom using:
 * 10 Silk
 * 1 Black String
 
-### Gold/Platinum Pendant
+### Gold/Platinum Pendant 
+![Gold Pendant](https://github.com/Setnour6/CraftableTreasureBags/blob/master/Items/GoldPendant.png?raw=true)
+![Platinum Pendant](https://github.com/Setnour6/CraftableTreasureBags/blob/master/Items/PlatinumPendant.png?raw=true)
 
 A treasure item required for crafting the pre-hardmode vanilla boss treasure bags.
 
