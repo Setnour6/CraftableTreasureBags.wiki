@@ -13,7 +13,7 @@ Craftable on a Loom using:
 * 1 Black String
 
 ### Gold/Platinum Pendant 
-![Gold Pendant](https://github.com/Setnour6/CraftableTreasureBags/blob/master/Items/GoldPendant.png?raw=true) ![Platinum Pendant](https://github.com/Setnour6/CraftableTreasureBags/blob/master/Items/PlatinumPendant.png?raw=true)
+![Gold Pendant Image](https://github.com/Setnour6/CraftableTreasureBags/blob/master/Items/GoldPendant.png?raw=true) ![Platinum Pendant Image](https://github.com/Setnour6/CraftableTreasureBags/blob/master/Items/PlatinumPendant.png?raw=true)
 
 A treasure item required for crafting the pre-hardmode vanilla boss treasure bags.
 
@@ -22,6 +22,7 @@ Craftable on an Iron/Lead anvil using:
 * 2 Chains
 
 ### Adamantite/Titanium Pendant
+![Titanium Pendant Image](https://github.com/Setnour6/CraftableTreasureBags/blob/master/Items/AdamantitePendant.png?raw=true) ![Titanium Pendant](https://github.com/Setnour6/CraftableTreasureBags/blob/master/Items/TitaniumPendant.png?raw=true)
 
 A treasure item required for crafting the hardmode vanilla boss treasure bags.
 
