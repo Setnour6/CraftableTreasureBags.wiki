@@ -37,6 +37,8 @@ Alternative Recipe:
 ## Modded Items
 
 ### Gold/Platinum Fortress Artifact
+![Gold Fortress Artifact Image](https://github.com/Setnour6/CraftableTreasureBags/blob/master/Items/QwertyModItems/GoldFortressArtifact.png?raw=true)
+![Platinum Fortress Artifact Image](https://github.com/Setnour6/CraftableTreasureBags/blob/master/Items/QwertyModItems/PlatinumFortressArtifact.png?raw=true)
 
 A treasure item required for crafting the pre-hardmode boss treasure bags from Qwerty's Bosses and Items Mod.
 
@@ -46,6 +48,7 @@ Craftable on an Iron/Lead anvil using:
 * 1 Enchanted Whetstone (Qwerty's Bosses and Items Mod)
 
 ### Moonlight Artifact
+![Moonlight Artifact Image](https://github.com/Setnour6/CraftableTreasureBags/blob/master/Items/QwertyModItems/MoonlightFortressArtifact.png?raw=true)
 
 A treasure item required for crafting the hardmode boss treasure bags from Qwerty's Bosses and Items Mod.
 
