@@ -3,7 +3,7 @@
 ***
 ## Vanilla Items
 
-### Empty Treasure Bag
+### Empty Treasure Bag ![Empty Treasure Bag Image](https://github.com/Setnour6/CraftableTreasureBags/blob/master/Items/EmptyTreasureBag.png?raw=true)
 
 The base item for crafting boss treasure bags on both vanilla Terraria and other mods in modded Terraria.
 
